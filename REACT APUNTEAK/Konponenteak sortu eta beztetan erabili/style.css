@@ -1,0 +1,133 @@
+/* Estilo orokorrak */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+}
+
+.header {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #666;
+    margin: 5px 0 0 0;
+}
+
+/* Azalpen Kartak */
+.section {
+    width: 100%;
+}
+
+.section h2 {
+    font-size: 1.2rem;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.cards-container {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+.card {
+    flex: 1;
+    background: white;
+    padding: 15px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-top: 5px solid #9b59b6; /* Osagaientzako kolore morea */
+}
+
+.card h3 {
+    margin-top: 0;
+    font-size: 1.05rem;
+    color: #2c3e50;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.card p {
+    color: #555;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+/* INTERAKTIBITATE AREA: App-root txartel zuria (.console) */
+.section-interactive {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.app-root {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 360px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 2px dashed #9b59b6; /* App containerra badela markatzeko */
+}
+
+/* OSAGAI EN KUTXA ESPEZIFIKOAK (Fitxategi bakoitzaren estiloak) */
+.comp-header {
+    background-color: #34495e;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.comp-body-layout {
+    display: flex;
+    gap: 10px;
+    min-height: 120px;
+}
+
+.comp-sidebar {
+    background-color: #eaedf1;
+    color: #2c3e50;
+    padding: 10px;
+    border-radius: 6px;
+    width: 30%;
+    font-size: 0.8rem;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.comp-main-content {
+    background-color: #fdfefe;
+    border: 1px solid #e2e8f0;
+    color: #333;
+    padding: 15px;
+    border-radius: 6px;
+    width: 70%;
+    font-size: 0.85rem;
+}

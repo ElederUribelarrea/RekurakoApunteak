@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript: localStorage erabilera</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>JavaScript: localStorage</h1>
+        <p>Apunte praktikoak: Datuak nabigatzailean gorde webgunea itxi ondoren ere ez daitezen borratu</p>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>1. Erabilitako localStorage Tresnak</h2>
+            <div class="cards-container">
+                <div class="card local-method">
+                    <h3>💾 localStorage.setItem(gakoa, balioa)</h3>
+                    <p>Nabigatzailearen memorian testu bat **gordetzeko** erabiltzen da. Gako bat (izena) eta balio bat (testua) pasatu behar zaizkio bikote moduan.</p>
+                </div>
+                <div class="card local-method">
+                    <h3>🔍 localStorage.getItem(gakoa)</h3>
+                    <p>Memorian gordeta dagoen informazioa **gakoaren bidez bilatu eta berreskuratzeko** (irakurtzeko) metodoa da. Ez badago, <code>null</code> bueltatzen du.</p>
+                </div>
+            </div>
+            <div class="cards-container" style="margin-top: 15px;">
+                <div class="card local-method">
+                    <h3>❌ localStorage.removeItem(gakoa)</h3>
+                    <p>Gako zehatz bat eta horri lotutako balioa nabigatzailearen memoriatik **guztiz ezabatzeko** erabiltzen den funtzioa da.</p>
+                </div>
+                <div class="card local-method">
+                    <h3>🧹 localStorage.clear()</h3>
+                    <p>Nabigatzaileak webgune honi buruz memorian gordeta daukan **informazio guztia kolpe batetik borratzeko** eta dena hutsik uzteko metodoa.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-interactive">
+            <h2>2. Erakustaldi Interaktiboa</h2>
+            
+            <div class="console">
+                <h1 id="agurra">Ongi etorri, Bisitaria!</h1>
+                
+                <div class="input-group" style="margin-top: 15px;">
+                    <input type="text" id="izena-input" placeholder="Idatzi zure izena..." style="padding: 10px; width: 100%; border-radius: 6px; border: 1px solid #ccc; box-sizing: border-box; font-size: 1rem;">
+                </div>
+
+                <button id="btn-gorde">Gorde memorian</button>
+                <button id="btn-ezabatu" style="background-color: #dc3545; margin-top: 8px;">Ezabatu memoria</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

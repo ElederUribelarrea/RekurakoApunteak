@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React: Oinarrizko Hook-ak</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>React: Oinarrizko Hook-ak</h1>
+        <p>Apunte praktikoak: Funtzio-osagaiei superbotereak ematen dizkieten tresnak</p>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>1. Erabilitako Hook Tresnak</h2>
+            <div class="cards-container">
+                <div class="card react-hook">
+                    <h3>📦 useState(hasierakoBalioa)</h3>
+                    <p>Aldagai bat **Egoera (State)** bihurtzen du. Balio hori aldatzean, React-ek automatikoki berritzen du pantaila (Re-render).</p>
+                </div>
+                <div class="card react-hook">
+                    <h3>🔍 useRef(null)</h3>
+                    <p>HTML elementu bat **zuzenean hautatzeko** balio du (<code>getElementById</code>-ren ordezkoa). Aldatzean ez du pantaila berritzen.</p>
+                </div>
+            </div>
+            <div class="cards-container" style="margin-top: 15px;">
+                <div class="card react-hook">
+                    <h3>🔄 useEffect(funtzioa, [])</h3>
+                    <p>Osagaiaren bizi-zikloa kudeatzen du. Leihoa kargatzean **API deiak egiteko** edo kanpoko zerbitzuekin konektatzeko erabiltzen da.</p>
+                </div>
+                <div class="card react-hook">
+                    <h3>🌐 useContext(Testuingurua)</h3>
+                    <p>Datu globalak osagai guztien artean **"Wifi" bidez** konpartitzeko balio du, Prop-ak osagaiz osagai pasatu beharrik gabe.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-interactive">
+            <h2>2. Erakustaldi Interaktiboa (Hook Simulazioa)</h2>
+            
+            <div class="console">
+                <h1 id="profil-izena">Kargatzen... ⏳</h1>
+                <p>Egoera (useState): <span id="kontagailua" class="zenbakia">0</span> klik</p>
+                
+                <input type="text" id="nire-input" placeholder="Idatzi zerbait..." style="padding: 8px; width: 100%; border-radius: 6px; border: 1px solid #ccc; box-sizing: border-box; margin-top: 10px; display: none;">
+
+                <button id="btn-akzioa">Klik egin (useState)</button>
+                <button id="btn-fokusatu" style="background-color: #2ecc71; margin-top: 8px; display: none;">Fokusatu Inputa (useRef)</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

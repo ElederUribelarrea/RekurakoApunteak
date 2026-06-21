@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React: Baldintzapeko Renderizazioa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>React: Baldintzapeko Renderizazioa</h1>
+        <p>Apunte praktikoak: HTMLa dinamikoki nola erakutsi edo ezkutatu aplikazioaren egoeraren arabera</p>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>1. Erabilitako Errenderizazio Tresnak</h2>
+            <div class="cards-container">
+                <div class="card react-conditional">
+                    <h3>⚖️ Operadore Ternarioa (? :)</h3>
+                    <p>JSX barruan <code>if/else</code> bat egiteko modua da. <code>{konektatuta ? 'Kaixo' : 'Hasi Saioa'}</code> egiturarekin bi bide artetik bat aukeratzen du.</p>
+                </div>
+                <div class="card react-conditional">
+                    <h3>⚡ AND Operadorea (&&)</h3>
+                    <p>Baldintza bat betetzen denean **bakarrik** zerbait marrazteko erabiltzen da. Bestela, React-ek ez du ezta HTML kaxa hori sortuko ere.</p>
+                </div>
+            </div>
+            <div class="cards-container" style="margin-top: 15px;">
+                <div class="card react-conditional">
+                    <h3>↩️ Ezinbesteko Return Goiztiarra</h3>
+                    <p>Funtzio osagai baten hasieran <code>if</code> bat jarri daiteke errore bat edo kargatzen testu bat badago, osotasunezko beste <code>return</code> bat egiteko.</p>
+                </div>
+                <div class="card react-conditional">
+                    <h3>🚫 null Bueltatzea</h3>
+                    <p>React-en, osagai baten barruan baldintza baten ondorioz <code>return null;</code> egiten baduzu, osagai hori guztiz ezkutatuko da pantailatik.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-interactive">
+            <h2>2. Erakustaldi Interaktiboa (Panel Dinamikoa)</h2>
+            
+            <div class="buttons-row" style="margin-bottom: 15px; display: flex; gap: 10px; width: 100%;">
+                <button id="btn-toggle-konexioa" style="background-color: #34495e; color: white;">Aldatu Konexioa</button>
+                <button id="btn-toggle-mezuak" style="background-color: #2980b9; color: white;">Simulatu Mezu Berria</button>
+            </div>
+
+            <div class="console" id="panel-kaxa">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

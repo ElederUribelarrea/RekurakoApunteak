@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React: Props eta Osagaiak</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>React: Props (Propietateak)</h1>
+        <p>Apunte praktikoak: Osagaien artean datuak nola pasatu egitura berrerabilgarriak sortzeko</p>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>1. Erabilitako Props Kontzeptuak</h2>
+            <div class="cards-container">
+                <div class="card react-props">
+                    <h3>📦 Osagai Berrerabilgarria</h3>
+                    <p>HTML egitura molde bat da (adibidez, produktu kaxa bat). Behin idazten da eta **Props**-en bidez barruko testuak dinamikoki aldatzen dira.</p>
+                </div>
+                <div class="card react-props">
+                    <h3>📥 props (Parametroa)</h3>
+                    <p>Seme osagaiak jasotzen duen objektua da. Gurasoak bidalitako datu guztiak biltzen ditu (adibidez: <code>props.izena</code>).</p>
+                </div>
+            </div>
+            <div class="cards-container" style="margin-top: 15px;">
+                <div class="card react-props">
+                    <h3>🔒 Read-Only (Irakurtzeko soilik)</h3>
+                    <p>Props-ak ezin dira aldatu semearen barrutik. Datuak gurasoarenak dira; semeak soilik **marraztu** egiten ditu pantailan.</p>
+                </div>
+                <div class="card react-props">
+                    <h3>🎨 Estilo Dinamikoak</h3>
+                    <p>Props-ak ez dira testurako bakarrik; klaseak edo estiloak pasatzeko ere erabiltzen dira (adibidez, deskontu kolorea aldatzeko).</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-interactive">
+            <h2>2. Erakustaldi Interaktiboa (Denda Simulazioa)</h2>
+            <p>Sakatu beheko botoiak guraso osagaitik (Denda) seme osagaiei (Txartelak) props desberdinak pasatzeko:</p>
+            
+            <div class="buttons-row" style="margin-bottom: 15px; display: flex; gap: 10px; width: 100%;">
+                <button id="btn-kargatu-teknologia" style="background-color: #2980b9; color: white;">Kargatu Teknologia</button>
+                <button id="btn-kargatu-elikagaiak" style="background-color: #27ae60; color: white;">Kargatu Elikagaiak</button>
+            </div>
+
+            <div id="denda-container" class="products-grid">
+                <div class="empty-state">Sakatu botoi bat dendako produktuak props bidez kargatzeko...</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

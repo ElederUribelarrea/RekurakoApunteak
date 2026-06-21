@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React: Osagaiak Fitxategietan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>React: Osagaien Egitura (Multi-file Components)</h1>
+        <p>Apunte praktikoak: Webgunea fitxategi independentetan nola zatitu eta nola elkartu</p>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>1. Erabilitako Egitura Tresnak</h2>
+            <div class="cards-container">
+                <div class="card react-components">
+                    <h3>📁 Osagai Bakarra (.jsx)</h3>
+                    <p>React-en osagai bakoitzak bere fitxategi propioa izaten du (Adib: <code>Egitura.jsx</code>), kodea modularra, garbia eta mantentzen erraza izateko.</p>
+                </div>
+                <div class="card react-components">
+                    <h3>🚀 export default</h3>
+                    <p>Fitxategiaren amaieran jartzen da osagaia kanpora ateratzeko: <code>export default NireOsagaia;</code>. Horrela, beste fitxategiek erabili dezakete.</p>
+                </div>
+            </div>
+            <div class="cards-container" style="margin-top: 15px;">
+                <div class="card react-components">
+                    <h3>📥 import NireOsagaia from './...'</h3>
+                    <p>Osagai nagusiak beste fitxategietako "piezak" ekartzeko erabiltzen duen hitza da, egitura bere barruan muntatu ahal izateko.</p>
+                </div>
+                <div class="card react-components">
+                    <h3>🧩 App.jsx (Guraso Nagusia)</h3>
+                    <p>Aplikazioaren erroa edo osagai nagusia da. Bere lana gainerako osagai txiki guztiak barruan ordenatzea eta hierarkia sortzea da.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-interactive">
+            <h2>2. Erakustaldi Interaktiboa (Osagaien Puzzlea)</h2>
+            <p>Eskuineko panel txikian ikus dezakezu nola fitxategi ezberdinetako hiru pieza (Goiburua, Menua eta Edukia) osagai nagusi baten barruan bateratzen diren.</p>
+            
+            <div class="console app-root" id="app-muntatzailea">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apunteak - Garapen Webgunea</title>
+    <style>
+        :root {
+            --js-color: #f7df1e;
+            --js-dark: #dab800;
+            --react-color: #61dafb;
+            --react-dark: #21a1c4;
+            --bg-color: #1e1e24;
+            --card-bg: #2a2a35;
+            --text-color: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+            text-align: center;
+        }
+
+        .subtitle {
+            color: #aaa;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        .section-card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            border-top: 5px solid transparent;
+        }
+
+        .js-section {
+            border-top-color: var(--js-color);
+        }
+
+        .react-section {
+            border-top-color: var(--react-color);
+        }
+
+        h2 {
+            margin-top: 0;
+            font-size: 1.8rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .btn {
+            display: block;
+            padding: 12px 15px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.2s ease;
+            text-align: left;
+        }
+
+        /* Estilos específicos para los botones de JS */
+        .js-section .btn {
+            background-color: rgba(247, 223, 30, 0.1);
+            color: var(--js-color);
+            border: 1px solid rgba(247, 223, 30, 0.3);
+        }
+
+        .js-section .btn:hover {
+            background-color: var(--js-color);
+            color: #000000;
+            transform: translateX(5px);
+            box-shadow: 0 0 10px rgba(247, 223, 30, 0.4);
+        }
+
+        /* Estilos específicos para los botones de React */
+        .react-section .btn {
+            background-color: rgba(97, 218, 251, 0.1);
+            color: var(--react-color);
+            border: 1px solid rgba(97, 218, 251, 0.3);
+        }
+
+        .react-section .btn:hover {
+            background-color: var(--react-color);
+            color: #000000;
+            transform: translateX(5px);
+            box-shadow: 0 0 10px rgba(97, 218, 251, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Nire Ikasketa Apunteak</h1>
+    <p class="subtitle">Egin klik azpian azaldutako gaietako edozeinetara nabigatzeko.</p>
+
+    <div class="container">
+
+        <div class="section-card js-section">
+            <h2>🟨 JS APUNTEAK</h2>
+            <div class="btn-grid">
+                <a class="btn" href="JS APUNTEAK/API fetch azalpena/index.html">🌐 API Fetch Azalpena</a>
+                <a class="btn" href="JS APUNTEAK/Arrayak/index.html">📊 Arrayak eta Metodoak</a>
+                <a class="btn" href="JS APUNTEAK/DOM eta ebentuak/index.html">🖱️ DOM eta Ebentuak</a>
+                <a class="btn" href="JS APUNTEAK/ForEach azalpena/index.html">🔄 ForEach Azalpena</a>
+                <a class="btn" href="JS APUNTEAK/localStorage/index.html">💾 LocalStorage erabilera</a>
+            </div>
+        </div>
+
+        <div class="section-card react-section">
+            <h2>⚛️ REACT APUNTEAK</h2>
+            <div class="btn-grid">
+                <a class="btn" href="REACT APUNTEAK/Baldintzapeko renderizazioa/index.html">🔀 Baldintzapeko Renderizazioa</a>
+                <a class="btn" href="REACT APUNTEAK/Ebentuen erabilera/index.html">⚡ Ebentuen Erabilera</a>
+                <a class="btn" href="REACT APUNTEAK/Estiloen aplikazioa/index.html">🎨 Estiloen Aplikazioa</a>
+                <a class="btn" href="REACT APUNTEAK/Hooks-ak/index.html">🎣 Hooks-ak (useState / useEffect)</a>
+                <a class="btn" href="REACT APUNTEAK/Konponenteak sortu eta beztetan erabili/index.html">🧩 Konponenteak Sortu eta Erabili</a>
+                <a class="btn" href="REACT APUNTEAK/Map eta Filter erabilera/index.html">🔍 Map eta Filter Erabilera</a>
+                <a class="btn" href="REACT APUNTEAK/Props-ak/index.html">📦 Props-en Erabilera</a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

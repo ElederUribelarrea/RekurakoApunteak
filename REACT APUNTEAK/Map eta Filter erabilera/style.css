@@ -1,0 +1,127 @@
+/* Estilo orokorrak */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+}
+
+.header {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #666;
+    margin: 5px 0 0 0;
+}
+
+/* Azalpen Kartak */
+.section {
+    width: 100%;
+}
+
+.section h2 {
+    font-size: 1.2rem;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.cards-container {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+.card {
+    flex: 1;
+    background: white;
+    padding: 15px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-top: 5px solid #1abc9c; /* Map/Filter-entzako berde-turkesa kolorea */
+}
+
+.card h3 {
+    margin-top: 0;
+    font-size: 1.05rem;
+    color: #2c3e50;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.card p {
+    color: #555;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+/* Interaktibitate area - Zure jatorrizko .console txartel zuria */
+.section-interactive {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.console {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 340px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    font-size: 1.4rem;
+    margin-top: 0;
+}
+
+/* Zeregin elementuen estiloa */
+.zeregin-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8f9fa;
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    border-left: 4px solid #1abc9c;
+    font-size: 0.95rem;
+    color: #333;
+}
+
+.zeregin-item button {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 4px 8px;
+    font-size: 0.75rem;
+    border-radius: 4px;
+    cursor: pointer;
+    width: auto;
+    margin: 0;
+}
+
+.zeregin-item button:hover {
+    background: #c0392b;
+}

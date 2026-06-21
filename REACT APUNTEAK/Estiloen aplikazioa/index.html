@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React: Estiloen Aplikazioa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>React: Estiloak eta Diseinua (Styling)</h1>
+        <p>Apunte praktikoak: HTML elementuak nola apaindu className eta Inline Style bidez</p>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>1. Erabilitako Estilo Tresnak</h2>
+            <div class="cards-container">
+                <div class="card react-styles">
+                    <h3>🏷️ className Atributua</h3>
+                    <p>HTMLko <code>class</code> ordezkatzen du React-en. Kanpoko CSS fitxategi bateko klaseak lotzeko erabiltzen da: <code>className="kaxa-zuria"</code>.</p>
+                </div>
+                <div class="card react-styles">
+                    <h3>🎨 Inline Styles style={{}}</h3>
+                    <p>Estiloak zuzenean elementuan jartzeko, bi giltza ireki behar dira. Kanpoko giltzak JavaScript dela dio, eta barrukoek objektu bat dela.</p>
+                </div>
+            </div>
+            <div class="cards-container" style="margin-top: 15px;">
+                <div class="card react-styles">
+                    <h3>🐫 camelCase Propietateak</h3>
+                    <p>Inline estiloetan gidoiak (<code>-</code>) debekatuta daude. CSSko <code>font-size</code> React-en <code>fontSize</code> bihurtzen da, eta <code>background-color</code>, <code>backgroundColor</code>.</p>
+                </div>
+                <div class="card react-styles">
+                    <h3>⚡ Klase Dinamikoak</h3>
+                    <p>Egoeraren arabera klase bat edo beste jarri daiteke ternarioak erabiliz: <code>className={aktibo ? 'aktibo' : 'itzalita'}</code>.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-interactive">
+            <h2>2. Erakustaldi Interaktiboa (Estilo Aldaketa Dinamikoa)</h2>
+            <p>Klikatu botoietan jokalariaren txartelari estiloak (koloreak eta klaseak) modu dinamikoan aldatzeko:</p>
+            
+            <div class="buttons-row" style="margin-bottom: 15px; display: flex; gap: 10px; width: 100%;">
+                <button id="btn-estilo-futbola" style="background-color: #27ae60; color: white;">Futbol Estiloa ⚽</button>
+                <button id="btn-estilo-saskibaloia" style="background-color: #e67e22; color: white;">Saskibaloia Estiloa 🏀</button>
+            </div>
+
+            <div class="console jokalari-card" id="txartel-edukiontzia">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+React:
+- Hooks: useState, useRef, useEffect, useContext.
+- props
+- Ebentuen erabilera
+- "map" eta "filter" erabilera
+- Baldintzapeko renderizazioa
+- Konponenteak sortu eta erabili (fitxategi ezberdinetan)
+- Estiloen aplikazioa

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript: Array, Set eta Map</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>JavaScript Datu Egiturak</h1>
+        <p>Apunte praktikoak: Array, Set, Map eta Spread (...) </p>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>1. Kontzeptu Orokorrak</h2>
+            <div class="cards-container">
+                <div class="card array">
+                    <h3>📦 Array</h3>
+                    <p>Zerrenda ordenatuak. Balioak <strong>errepikatu daitezke</strong>. Indize posizionalak dituzte (0, 1, 2...).</p>
+                </div>
+                <div class="card set">
+                    <h3>✨ Set</h3>
+                    <p>Balio <strong>bakarren</strong> multzoak. Ez du uzten elementurik errepikatzen. Oso azkarra da datuak egiaztatzen.</p>
+                </div>
+                <div class="card map">
+                    <h3>🔑 Map</h3>
+                    <p>Hiztegiak (<strong>Gako-Balio</strong> bikoteak). Gakoak edozein datu mota izan daitezke (baita objektuak ere).</p>
+                </div>
+            </div>
+
+            <div class="card spread" style="margin-top: 20px; border-top: 5px solid #e74c3c;">
+                <h3>⚡ Spread Operator (...)</h3>
+                <p>Egitura baten barruko elementuak <strong>"esparruan" edo ateratzen ditu</strong> (kaxa ireki eta bonboiak banan-banan ateratzea bezala). Adibidez, Set bat Array bihurtzeko edo bi array listatuta elkartzeko balio du, barruan array konplexu bat sartu ordez.</p>
+            </div>
+        </div>
+
+        <div class="section-interactive">
+            <h2>2. Erakustaldi Interaktiboa</h2>
+            <p>Klikatu botoietan egitura bakoitzak JavaScript-en nola funtzionatzen duen ikusteko:</p>
+            
+            <div class="buttons">
+                <button id="btn-array" class="btn-arr">Proba egin: Array</button>
+                <button id="btn-set" class="btn-st">Proba egin: Set eta (...)</button>
+                <button id="btn-map" class="btn-mp">Proba egin: Map</button>
+            </div>
+
+            <div class="console">
+                <div id="console-output">// Emaitza hemen agertuko da...</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

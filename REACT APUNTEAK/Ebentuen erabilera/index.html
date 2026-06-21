@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React: Ebentuen Erabilera</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>React: Ebentuen Erabilera (Event Handling)</h1>
+        <p>Apunte praktikoak: Erabiltzailearen ekintzak (klikak, idazketak) nola harrapatu eta kudeatu</p>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>1. Erabilitako Ebentu Kontzeptuak</h2>
+            <div class="cards-container">
+                <div class="card react-events">
+                    <h3>⚡ camelCase Sintaxia</h3>
+                    <p>React-en ebentuak hizki handiz bereizten dira HTMLko elementuetan: adibidez, <code>onClick</code>, <code>onChange</code> edo <code>onSubmit</code>.</p>
+                </div>
+                <div class="card react-events">
+                    <h3>📞 Erreferentzia bidez pasatu</h3>
+                    <p>Funtzioak ez dira testu gisa exekutatzen. Giltza artean funtzioaren izena bakarrik jartzen da: <code>onClick={kudeatuKlik}</code>.</p>
+                </div>
+            </div>
+            <div class="cards-container" style="margin-top: 15px;">
+                <div class="card react-events">
+                    <h3>🛡️ SyntheticEvent (e)</h3>
+                    <p>React-ek ebentu objektu bat (<code>e</code>) pasatzen dio funtzioari. Horri esker, adibidez, <code>e.target.value</code> erabiliz input bateko testua irakurri dezakegu.</p>
+                </div>
+                <div class="card react-events">
+                    <h3>🛑 e.preventDefault()</h3>
+                    <p>Formularioetan nabigatzailearen berezko portaera (orrialdea freskatzea bidaltzean) gelditzeko erabiltzen den ezinbesteko metodoa da.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-interactive">
+            <h2>2. Erakustaldi Interaktiboa (Ebentu Simulazioa)</h2>
+            
+            <div class="console">
+                <h1>Iragazi Ikastaroak</h1>
+                <p id="ebentu-logger" style="font-size: 0.8rem; color: #e74c3c; font-style: italic; margin-bottom: 10px;">Ebentua: Zain...</p>
+
+                <div class="input-group">
+                    <input type="text" id="bilatzaile-input" placeholder="Idatzi bilatzeko (Adib: React)..." style="padding: 10px; width: 100%; border-radius: 6px; border: 1px solid #ccc; box-sizing: border-box; font-size: 0.9rem;">
+                </div>
+
+                <ul id="ikastaro-zerrenda" style="text-align: left; margin-top: 15px; padding-left: 20px; color: #333; line-height: 1.8;">
+                    <li>React Oinarriak</li>
+                    <li>JavaScript Aurreratua</li>
+                    <li>CSS Flexbox eta Grid</li>
+                    <li>Node.js APIak</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

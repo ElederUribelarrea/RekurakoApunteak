@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript: DOM Elementuak eta Propietateak</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1 id="titulua">JavaScript: DOM Elementuak</h1>
+        <p>Apunte praktikoak: Ariketan erabilitako JS tresna zehatzen azalpena</p>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>1. Erabilitako JS Tresnak</h2>
+            <div class="cards-container">
+                <div class="card dom-element">
+                    <h3>🔍 document.getElementById()</h3>
+                    <p>HTML fitxategiko elementu bat bere <code>id</code> gakoaren bidez bilatu eta JavaScript-era ekartzeko metodoa da. Gure "zubia" da.</p>
+                </div>
+                <div class="card dom-element">
+                    <h3>⚡ addEventListener()</h3>
+                    <p>Elementu bati gertaerak (klikak, adibidez) entzuteko jartzen zaion "radar" bat da. Klik egitean, barruko funtzioa exekutatzen du.</p>
+                </div>
+            </div>
+            <div class="cards-container" style="margin-top: 15px;">
+                <div class="card dom-element">
+                    <h3>📝 textContent</h3>
+                    <p>HTML elementu baten barruko testua irakurtzeko edo **testu berri bat idazteko** propietatea da (adibidez, kontagailuaren zenbakia aldatzeko).</p>
+                </div>
+                <div class="card dom-element">
+                    <h3>🎨 classList (add / remove)</h3>
+                    <p>HTML elementu bati CSS klaseak **dinamikoki gehitzeko** (<code>.add</code>) edo **kentzeko** (<code>.remove</code>) erabiltzen da, estiloak aldatzeko.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-interactive">
+            <h2>2. Erakustaldi Interaktiboa</h2>
+            
+            <div class="console">
+                <p>Klik kopurua: <span id="kontagailua" class="zenbakia">0</span></p>
+                <button id="botoia">Klik egin hemen!</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

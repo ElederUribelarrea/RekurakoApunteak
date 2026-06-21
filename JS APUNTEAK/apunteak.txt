@@ -1,0 +1,6 @@
+JavaScript:
+- DOM manipulazioa, ebentuak barne.
+- Array-en erabilera (array, set, map)
+- forEach erabilera
+- localStorage
+-  API fetch

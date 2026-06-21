@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript: API Fetch erabilera</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>JavaScript: API Fetch</h1>
+        <p>Apunte praktikoak: Interneteko zerbitzari batetik datuak (JSON) asinkronoki nola eskatu eta nola erabili</p>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>1. Erabilitako Fetch Tresnak</h2>
+            <div class="cards-container">
+                <div class="card fetch-method">
+                    <h3>🌐 fetch(url)</h3>
+                    <p>Interneteko helbide (URL) bati eskaera bat bidaltzeko funtzioa da. Linean dagoen zerbitzari bati atea jotzea bezala da. Konexioa asinkronoa da (itxaron egin behar da).</p>
+                </div>
+                <div class="card fetch-method">
+                    <h3>🔄 response.json()</h3>
+                    <p>Zerbitzariak ematen digun erantzun gordina **JavaScript objektu edo array** bihurtzen duen funtzioa da, gure kodean datuak erraz erabili ahal izateko.</p>
+                </div>
+            </div>
+            <div class="cards-container" style="margin-top: 15px;">
+                <div class="card fetch-method">
+                    <h3>✅ .then()</h3>
+                    <p>Asinkronotasuna kudeatzeko erabiltzen da. "Hau amaitzen denean (zerbitzariak erantzutean), **egin hurrengo hau**" esateko balio du.</p>
+                </div>
+                <div class="card fetch-method">
+                    <h3>❌ .catch()</h3>
+                    <p>Eskaeran zerbait gaizki badoa (internetik gabe gaude, zerbitzaria erorita dago, URLa okerra da...), **akatsa harrapatu** eta UI-a ez apurtzeko erabiltzen da.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-interactive">
+            <h2>2. Erakustaldi Interaktiboa</h2>
+            
+            <div class="console" id="pertsona-kaxa">
+                <div id="kargatzen-testua">
+                    <h1>API Kanpoko Datuak</h1>
+                    <p>Sakatu beheko botoia API bati deitu eta erabiltzaile bat ausaz kargatzeko.</p>
+                </div>
+                
+                <div id="erabiltzaile-profila" style="display: none;">
+                    <img id="profil-argazkia" src="" alt="Argazkia" style="border-radius: 50%; width: 100px; height: 100px; border: 3px solid #3498db; margin-bottom: 10px;">
+                    <h1 id="profil-izena">Izena Hemen</h1>
+                    <p id="profil-eposta" class="zenbakia" style="font-size: 0.9.rem; color: #7f8c8d; word-break: break-all;">eposta@test.com</p>
+                </div>
+
+                <button id="btn-fetch">Ekarri Erabiltzailea</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
